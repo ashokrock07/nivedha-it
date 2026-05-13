@@ -1,0 +1,45 @@
+{
+  "students": [
+    { "id": 1, "name": "Ravi Kumar", "phone": "9876543210", "course": "Java Full Stack", "batch": "Dec Morning", "fee_total": 35000, "fee_paid": 20000, "fee_due": 15000, "due_date": "2024-12-01", "progress": 65, "status": "overdue" },
+    { "id": 2, "name": "Priya Sharma", "phone": "8765432109", "course": "Data Science", "batch": "Nov Evening", "fee_total": 40000, "fee_paid": 31500, "fee_due": 8500, "due_date": "2024-12-05", "progress": 45, "status": "overdue" },
+    { "id": 3, "name": "Suresh Rao", "phone": "9988776655", "course": "AWS DevOps", "batch": "Dec Weekend", "fee_total": 38000, "fee_paid": 16000, "fee_due": 22000, "due_date": "2024-11-28", "progress": 80, "status": "overdue" },
+    { "id": 4, "name": "Anjali M.", "phone": "7766554433", "course": "SAP FICO", "batch": "Jan Batch", "fee_total": 45000, "fee_paid": 33000, "fee_due": 12000, "due_date": "2024-12-03", "progress": 10, "status": "overdue" },
+    { "id": 5, "name": "Arun Prasad", "phone": "9876001122", "course": "Java Full Stack", "batch": "Dec Morning", "fee_total": 35000, "fee_paid": 35000, "fee_due": 0, "due_date": null, "progress": 65, "status": "paid" },
+    { "id": 6, "name": "Pooja K.", "phone": "8800990011", "course": "AWS DevOps", "batch": "Dec Weekend", "fee_total": 38000, "fee_paid": 38000, "fee_due": 0, "due_date": null, "progress": 80, "status": "paid" },
+    { "id": 7, "name": "Naveen G.", "phone": "7799881122", "course": "SAP FICO", "batch": "Jan Batch", "fee_total": 45000, "fee_paid": 22500, "fee_due": 22500, "due_date": "2024-12-20", "progress": 10, "status": "partial" },
+    { "id": 8, "name": "Rekha M.", "phone": "9900112233", "course": "Manual Testing", "batch": "Dec Morning", "fee_total": 25000, "fee_paid": 25000, "fee_due": 0, "due_date": null, "progress": 55, "status": "paid" },
+    { "id": 9, "name": "Deepak V.", "phone": "8811223344", "course": "MERN Stack", "batch": "Dec Evening", "fee_total": 38000, "fee_paid": 28000, "fee_due": 10000, "due_date": "2024-12-08", "progress": 30, "status": "overdue" },
+    { "id": 10, "name": "Sita Ram", "phone": "9922334455", "course": "Data Science", "batch": "Nov Evening", "fee_total": 40000, "fee_paid": 20000, "fee_due": 20000, "due_date": "2024-12-10", "progress": 45, "status": "overdue" }
+  ],
+  "enquiries": [
+    { "id": 1, "name": "Kiran Reddy", "phone": "9876512345", "course": "MERN Stack", "date": "2024-12-19", "status": "admitted", "next_followup": null, "notes": "Joined Jan batch" },
+    { "id": 2, "name": "Meena Devi", "phone": "8765123456", "course": "Python Full Stack", "date": "2024-12-19", "status": "followup", "next_followup": "2024-12-20 11:00", "notes": "Interested, needs to confirm" },
+    { "id": 3, "name": "Vijay Teja", "phone": "9988123456", "course": "Machine Learning", "date": "2024-12-18", "status": "demo_booked", "next_followup": "2024-12-20 15:00", "notes": "Demo at 3pm tomorrow" },
+    { "id": 4, "name": "Lakshmi A.", "phone": "7766123456", "course": "Power BI", "date": "2024-12-18", "status": "followup", "next_followup": "2024-12-19 17:00", "notes": "Call evening" },
+    { "id": 5, "name": "Raju P.", "phone": "9011223344", "course": "SAP ABAP", "date": "2024-12-17", "status": "not_responding", "next_followup": null, "notes": "Not picking calls, WhatsApp sent" }
+  ],
+  "batches": [
+    { "id": 1, "course": "Java Full Stack", "timing": "9am-12pm", "trainer": "Ramesh K.", "students": 42, "start_date": "2024-10-15", "progress": 65, "status": "ongoing" },
+    { "id": 2, "course": "Data Science", "timing": "2pm-5pm", "trainer": "Sridhar M.", "students": 38, "start_date": "2024-11-01", "progress": 40, "status": "ongoing" },
+    { "id": 3, "course": "MERN Stack", "timing": "6pm-9pm", "trainer": "Rahul B.", "students": 31, "start_date": "2024-11-15", "progress": 35, "status": "ongoing" },
+    { "id": 4, "course": "AWS DevOps", "timing": "10am-1pm", "trainer": "Venkat R.", "students": 29, "start_date": "2024-09-20", "progress": 80, "status": "ending_soon" },
+    { "id": 5, "course": "SAP FICO", "timing": "9am-12pm", "trainer": "Mahesh P.", "students": 24, "start_date": "2024-12-20", "progress": 5, "status": "starting_soon" },
+    { "id": 6, "course": "Machine Learning", "timing": "3pm-6pm", "trainer": "Divya S.", "students": 35, "start_date": "2024-11-10", "progress": 40, "status": "ongoing" }
+  ],
+  "staff": [
+    { "id": 1, "name": "Ramesh Kumar", "role": "Java Trainer", "batches": 2, "attendance": 96, "salary": 55000, "status": "present" },
+    { "id": 2, "name": "Sridhar Mohan", "role": "Data Science Trainer", "batches": 1, "attendance": 98, "salary": 60000, "status": "present" },
+    { "id": 3, "name": "Rahul Babu", "role": "MERN Trainer", "batches": 2, "attendance": 92, "salary": 50000, "status": "late" },
+    { "id": 4, "name": "Preethi R.", "role": "Counselor", "batches": 0, "attendance": 100, "salary": 30000, "status": "present" },
+    { "id": 5, "name": "Sunita D.", "role": "Admin", "batches": 0, "attendance": 94, "salary": 28000, "status": "present" },
+    { "id": 6, "name": "Venkat Rao", "role": "AWS Trainer", "batches": 1, "attendance": 90, "salary": 58000, "status": "absent" },
+    { "id": 7, "name": "Mahesh P.", "role": "SAP Trainer", "batches": 1, "attendance": 95, "salary": 52000, "status": "present" },
+    { "id": 8, "name": "Divya S.", "role": "ML Trainer", "batches": 1, "attendance": 97, "salary": 56000, "status": "present" }
+  ],
+  "whatsapp_logs": [
+    { "id": 1, "student": "Ravi Kumar", "phone": "9876543210", "type": "fee_reminder", "message": "Fee reminder sent: ₹15,000 due", "time": "10:30 AM", "status": "delivered" },
+    { "id": 2, "student": "Suresh Rao", "phone": "9988776655", "type": "fee_reminder", "message": "Fee reminder sent: ₹22,000 due", "time": "10:31 AM", "status": "delivered" },
+    { "id": 3, "student": "Kiran Reddy", "phone": "9876512345", "type": "enquiry_reply", "message": "Course details sent for MERN Stack", "time": "11:00 AM", "status": "read" },
+    { "id": 4, "student": "Vijay Teja", "phone": "9988123456", "type": "demo_confirmation", "message": "Demo class confirmed for Dec 20", "time": "11:30 AM", "status": "read" }
+  ]
+}
